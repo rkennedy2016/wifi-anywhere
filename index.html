@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>WiFiAnywhere</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#007aff">
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; margin: 40px; }
+    h1 { color: #007aff; }
+    .install-btn {
+      background: #007aff; color: white; padding: 12px 24px;
+      border-radius: 12px; font-size: 18px; border: none; cursor: pointer;
+    }
+    #overlay {
+      display:none; position:fixed; top:0; left:0; right:0; bottom:0;
+      background:rgba(0,0,0,0.7); color:white; text-align:center; padding-top:100px;
+    }
+  </style>
+</head>
+<body>
+  <h1>WiFiAnywhere</h1>
+  <p>Get Wi-Fi anywhere you go…</p>
+  <button class="install-btn" onclick="showOverlay()">Install</button>
+
+  <div id="overlay">
+    <h2>Installing WiFiAnywhere…</h2>
+    <p>Step 2: Tap the <strong>Share</strong> icon in Safari<br>
+    and choose <strong>Add to Home Screen</strong>.</p>
+  </div>
+
+  <script>
+    function showOverlay() {
+      document.getElementById('overlay').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
