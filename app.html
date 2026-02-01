@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>WiFiHack</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; margin: 40px; }
+    h1 { color: #007aff; }
+    #slider { font-size: 20px; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <h1>WiFiHack</h1>
+  <div id="slider">Loading...</div>
+
+  <script>
+    const messages = [
+      "WiFiAnywhere: Connect anywhere!",
+      "WiFiAnywhere: Unlimited free Wi-Fi!",
+      "WiFiAnywhere: Just kidding, it’s a prank!"
+    ];
+    let i = 0;
+    function showMessage() {
+      document.getElementById('slider').innerText = messages[i];
+      i = (i + 1) % messages.length;
+    }
+    setInterval(showMessage, 2000);
+    showMessage();
+  </script>
+</body>
+</html>
