@@ -6,12 +6,18 @@
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#007aff">
   <style>
-    body { font-family: -apple-system, sans-serif; text-align: center; margin: 40px; }
-    h1 { color: #007aff; }
-    .install-btn {
-      background: #007aff; color: white; padding: 12px 24px;
-      border-radius: 12px; font-size: 18px; border: none; cursor: pointer;
+    body { font-family: -apple-system, sans-serif; margin: 0; background:#f9f9f9; }
+    .header { display:flex; align-items:center; padding:20px; background:white; }
+    .icon { width:80px; height:80px; border-radius:16px; background:#007aff; margin-right:20px; }
+    .title { flex:1; }
+    .get-btn {
+      background:#007aff; color:white; padding:8px 16px;
+      border-radius:16px; font-weight:bold; border:none; cursor:pointer;
     }
+    .ratings { padding:20px; font-size:14px; color:#555; }
+    .screenshots { display:flex; overflow-x:auto; padding:20px; }
+    .screenshots img { width:200px; height:400px; margin-right:10px; border-radius:12px; background:#ddd; }
+    .desc { padding:20px; font-size:16px; line-height:1.4; }
     #overlay {
       display:none; position:fixed; top:0; left:0; right:0; bottom:0;
       background:rgba(0,0,0,0.7); color:white; text-align:center; padding-top:100px;
@@ -19,9 +25,28 @@
   </style>
 </head>
 <body>
-  <h1>WiFiAnywhere</h1>
-  <p>Get Wi-Fi anywhere you go…</p>
-  <button class="install-btn" onclick="showOverlay()">Install</button>
+  <div class="header">
+    <div class="icon"></div>
+    <div class="title">
+      <h2>WiFiAnywhere</h2>
+      <p>Get Wi-Fi anywhere you go</p>
+    </div>
+    <button class="get-btn" onclick="showOverlay()">GET</button>
+  </div>
+
+  <div class="ratings">⭐️⭐️⭐️⭐️⭐️ 4.9 • 1.2K Ratings</div>
+
+  <div class="screenshots">
+    <img src="screenshot1.png" alt="screenshot">
+    <img src="screenshot2.png" alt="screenshot">
+    <img src="screenshot3.png" alt="screenshot">
+  </div>
+
+  <div class="desc">
+    WiFiAnywhere lets you connect to Wi-Fi anywhere in the world instantly.
+    <br><br>
+    Just tap GET to install and enjoy unlimited connectivity.
+  </div>
 
   <div id="overlay">
     <h2>Installing WiFiAnywhere…</h2>
